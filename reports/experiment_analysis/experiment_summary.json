@@ -1,0 +1,17 @@
+{
+    "assigned_users": 42000,
+    "control_users": 20902,
+    "free_delivery_users": 21098,
+    "weekly_panel_rows": 336000,
+    "bootstrap_iterations": 5000,
+    "permutation_iterations": 5000,
+    "novelty_analysis": {
+        "linear_interaction_coefficient": -0.003374659660391083,
+        "linear_interaction_p_value": 5.367675313413811e-14,
+        "categorical_week_joint_statistic": 67.26226442214572,
+        "categorical_week_joint_p_value": 5.271815997498962e-12,
+        "categorical_interaction_terms": 7,
+        "weekly_tests_significant_after_holm": 6,
+        "weekly_tests_total": 8
+    }
+}
