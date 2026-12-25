@@ -1,0 +1,16 @@
+city_scope,customers_with_night_orders,repeat_night_customers,repeat_rate_pct
+Bengaluru,3089.0,2655.0,85.95014567821302
+Gurugram,1583.0,1359.0,85.84965255843335
+Hyderabad,1560.0,1321.0,84.67948717948718
+Mumbai,2736.0,2352.0,85.96491228070175
+Bengaluru|Gurugram,4672.0,4014.0,85.91609589041096
+Bengaluru|Hyderabad,4649.0,3976.0,85.52376855237685
+Bengaluru|Mumbai,5825.0,5007.0,85.95708154506438
+Gurugram|Hyderabad,3143.0,2680.0,85.26885141584474
+Gurugram|Mumbai,4319.0,3711.0,85.92266728409354
+Hyderabad|Mumbai,4296.0,3673.0,85.49813780260708
+Bengaluru|Gurugram|Hyderabad,6232.0,5335.0,85.60654685494224
+Bengaluru|Gurugram|Mumbai,7408.0,6366.0,85.9341252699784
+Bengaluru|Hyderabad|Mumbai,7385.0,6328.0,85.68720379146919
+Gurugram|Hyderabad|Mumbai,5879.0,5032.0,85.59278788909678
+Bengaluru|Gurugram|Hyderabad|Mumbai,8968.0,7687.0,85.71587867975022
