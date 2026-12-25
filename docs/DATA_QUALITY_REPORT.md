@@ -2,7 +2,7 @@
 
 **Dataset:** Zippto Night Owl v1.1  
 **Project:** GoTrust — Data Analyst (Gen AI), Build  
-**Status:** Initial cleaning implementation and validation completed locally; business KPI calculations are not yet complete.
+**Status:** The M1 data-quality and cleaning workflow is complete. This report documents source inspection, cleaning decisions, full-dataset validation, and the automated cleaning tests. Downstream business, experiment, and dashboard results are documented in the linked reports below.
 
 ## 1. Scope and source files
 
@@ -175,10 +175,8 @@ The supplied cost definitions are:
 
 For the later contribution-margin calculation, night-store cost must be allocated across the full grid of night-enabled store × in-scope night date, including store-nights with zero orders. This report does not calculate contribution margin or make a profitability recommendation.
 
-## 9. Remaining work and limitations
+## 9. Limitations and downstream analysis
 
-- Add explicit automated tests for the exact 00:00/04:00 IST night-window boundary and the 28 September 2026 launch cutoff.
-- Review the cleaning implementation and audit semantics before treating M1 as fully signed off.
+- The pytest suite does not contain explicit automated tests for the exact 00:00/04:00 IST night-window boundary or the 28 September 2026 launch cutoff. The night-window and launch-cutoff rules are defined and applied in the downstream SQL analytical views; this report does not claim boundary-specific unit-test coverage.
 - The reproducible runner `python -m src.run_data_quality` now writes the cleaned CSV outputs, `validation_results.csv`, and `data_quality_audit.json` under `data/processed/`. These generated row-level outputs are excluded from the public repository.
-- Continue to M2 unit economics and M3 business questions after the remaining boundary tests and final M1 review.
-- No business KPI results, experiment effects, statistical significance, dashboard, or CFO recommendation are asserted in this report.
+- This report covers the M1 data-quality workflow; it does not present downstream KPI calculations or make profitability recommendations. For completed downstream results, see the [business-question outputs](../reports/business_answers/answer_table.csv), [free-delivery experiment report](../reports/experiment_analysis/EXPERIMENT_ANALYSIS.md), [CFO Decision Memo](../reports/CFO_DECISION_MEMO.md), and [live dashboard](https://zippto-midnight-insights.streamlit.app/).
