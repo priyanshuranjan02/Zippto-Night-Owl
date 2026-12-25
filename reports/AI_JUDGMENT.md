@@ -1,8 +1,10 @@
 # AI JUDGMENT & ANALYTICAL GOVERNANCE
 
 **Project:** Zippto Night Owl
+
 **Assessment:** GoTrust – Data Analyst (Gen AI) Build
-**Date:** 26 December 2026
+
+**Date:** 25 December 2026
 
 ## 1. Purpose
 
