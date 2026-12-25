@@ -1,9 +1,11 @@
 # CFO DECISION MEMO
 
-| **To** | Chief Financial Officer, Zippto |
-|---|---|
-| **From** | Analytics & Business Intelligence Team |
-| **Date** | 25 December 2026 |
+**To:** Chief Financial Officer, Zippto
+
+**From:** Analytics & Business Intelligence Team
+
+**Date:** 25 December 2026
+
 **Subject:** Financial viability of midnight–4 AM delivery operations
 
 ## Executive decision
